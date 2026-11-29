@@ -4450,6 +4450,29 @@
         "url": "https://www.stylec.co.kr/trials/168744"
       },
       "listed": "2026-11-28"
+    },
+    {
+      "id": "bbia-overglaze-yearend-x",
+      "brand": "삐아",
+      "handle": "@bbia_official",
+      "platform": "x",
+      "category": "lip",
+      "product": "2026 연말결산 BEST 오버 글레이즈 기획세트 (NEW 카라멜 시리즈 미니 포함) — 40명",
+      "start": "2026-11-29",
+      "end": "2026-12-03",
+      "announce": "2026-12-04",
+      "winners": 40,
+      "keywords": [
+        "팔로우",
+        "RT",
+        "구글폼",
+        "당발 12/04 개별 문자"
+      ],
+      "origin": "https://x.com/bbia_official/status/2126871490369040509",
+      "apply": {
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLScyWhwYNISklQT4GEPNKonDFzN6QfxHctg_5SEaD8nErw7Zsw/viewform"
+      },
+      "listed": "2026-11-29"
     }
   ],
   "events": [
@@ -4911,6 +4934,167 @@
       "origin": "https://x.com/TANGLEANGEL_KR/status/2126847097521701149",
       "apply": {
         "url": "https://x.com/TANGLEANGEL_KR/status/2126847097521701149"
+      },
+      "listed": "2026-11-29"
+    },
+    {
+      "id": "ev-dasique-oysale-shadow",
+      "brand": "데이지크",
+      "handle": "@dasiquekr",
+      "platform": "x",
+      "category": "multi",
+      "kind": "gift",
+      "product": "12월 올영세일 기념 — 섀도우 팔레트 어워즈 한정 기획 랜덤 4명, 팔로우+RT",
+      "start": "2026-11-29",
+      "end": "2026-12-01",
+      "announce": "2026-12-02",
+      "winners": 4,
+      "keywords": [
+        "팔로우",
+        "RT",
+        "랜덤 발송"
+      ],
+      "origin": "https://x.com/dasiquekr/status/2126873802386911592",
+      "apply": {
+        "url": "https://x.com/dasiquekr/status/2126873802386911592"
+      },
+      "listed": "2026-11-29"
+    },
+    {
+      "id": "ev-naverbeauty-sityea-rt",
+      "brand": "네이버 뷰티",
+      "handle": "@NAVERBEAUTY",
+      "platform": "x",
+      "category": "multi",
+      "kind": "comment",
+      "product": "시튜에아 뷰티데이 기념 — 에어리 무스 벨벳·글린트 립 글레이즈·클라우드 클레이 중 택1, 제품별 5명(총 15명)",
+      "start": "2026-11-29",
+      "end": "2026-12-05",
+      "announce": "2026-12-08",
+      "winners": 15,
+      "keywords": [
+        "팔로우",
+        "RT",
+        "댓글(희망 제품 필수)",
+        "인용 시 확률 UP"
+      ],
+      "origin": "https://x.com/NAVERBEAUTY/status/2126873794018955328",
+      "apply": {
+        "url": "https://x.com/NAVERBEAUTY/status/2126873794018955328"
+      },
+      "listed": "2026-11-29"
+    },
+    {
+      "id": "ev-anua-eoseongcho-rt",
+      "brand": "아누아",
+      "handle": "@anua_kr",
+      "platform": "x",
+      "category": "skin",
+      "kind": "gift",
+      "product": "어성초 라인 30만원 상당 구성 — 5명, 팔로우+RT",
+      "start": "2026-11-29",
+      "end": "2026-12-07",
+      "announce": "2026-12-07",
+      "winners": 5,
+      "keywords": [
+        "팔로우",
+        "RT",
+        "마감일 미표기·당발 12/07"
+      ],
+      "origin": "https://x.com/anua_kr/status/2126858687407100124",
+      "apply": {
+        "url": "https://x.com/anua_kr/status/2126858687407100124"
+      },
+      "listed": "2026-11-29"
+    },
+    {
+      "id": "ev-skin1004-sunserum-rt",
+      "brand": "스킨1004",
+      "handle": "@SKIN1004_KOR",
+      "platform": "x",
+      "category": "skin",
+      "kind": "gift",
+      "product": "워터핏 선세럼 올영 어워즈 수상 기념 한정 기획 출시 — 선세럼 & 센텔라 앰플 본품 5명, RT",
+      "start": "2026-11-29",
+      "end": "2026-12-03",
+      "announce": "2026-12-03",
+      "winners": 5,
+      "keywords": [
+        "RT",
+        "마감일 미표기·당발 12/03 오후"
+      ],
+      "origin": "https://x.com/SKIN1004_KOR/status/2126895428193128815",
+      "apply": {
+        "url": "https://x.com/SKIN1004_KOR/status/2126895428193128815"
+      },
+      "listed": "2026-11-29"
+    },
+    {
+      "id": "ev-celimax-txa-oy",
+      "brand": "셀리맥스",
+      "handle": "@Celimax_twt",
+      "platform": "x",
+      "category": "skin",
+      "kind": "comment",
+      "product": "올영세일 × TXA 라인 — 코코아 기프트박스 5명(마음+팔로우) + 티 기프트박스 5명(정답 댓글)",
+      "start": "2026-11-29",
+      "end": "2026-12-07",
+      "announce": "2026-12-07",
+      "winners": 10,
+      "keywords": [
+        "좋아요+팔로우",
+        "정답 댓글",
+        "마감일 미표기·당발 12/07"
+      ],
+      "origin": "https://x.com/Celimax_twt/status/2126858686169588123",
+      "apply": {
+        "url": "https://x.com/Celimax_twt/status/2126858686169588123"
+      },
+      "listed": "2026-11-29"
+    },
+    {
+      "id": "ev-mude-dreamhug-rt",
+      "brand": "뮤드",
+      "handle": "@mude_kr",
+      "platform": "x",
+      "category": "multi",
+      "kind": "gift",
+      "product": "드림 허그 블러쉬 NEW 컬러 출시 기념 — 전 컬러 3명, RT+팔로우",
+      "start": "2026-11-28",
+      "end": "2026-12-02",
+      "announce": "2026-12-02",
+      "winners": 3,
+      "keywords": [
+        "RT",
+        "팔로우",
+        "마감일 미표기·당발 12/02"
+      ],
+      "origin": "https://x.com/mude_kr/status/2126599761860182372",
+      "apply": {
+        "url": "https://x.com/mude_kr/status/2126599761860182372"
+      },
+      "listed": "2026-11-29"
+    },
+    {
+      "id": "ev-hanskin-minami-bday",
+      "brand": "한스킨",
+      "handle": "@hanskin_official",
+      "platform": "instagram",
+      "category": "skin",
+      "kind": "comment",
+      "product": "미나미(리센느) 생일 기념 — 핑크볼 광채세럼 + 미나미 포꾸 1종 3명, 팔로우+좋아요+축하 댓글",
+      "start": "2026-11-29",
+      "end": "2026-12-03",
+      "announce": "2026-12-04",
+      "winners": 3,
+      "keywords": [
+        "팔로우",
+        "좋아요",
+        "축하 댓글"
+      ],
+      "origin": "https://www.instagram.com/p/DgShzNjkdA_/",
+      "apply": {
+        "url": "https://www.instagram.com/p/DgShzNjkdA_/"
       },
       "listed": "2026-11-29"
     }
