@@ -5097,6 +5097,53 @@
         "url": "https://www.instagram.com/p/DgShzNjkdA_/"
       },
       "listed": "2026-11-29"
+    },
+    {
+      "id": "ev-cnp-ampoule-rt",
+      "brand": "CNP 차앤박",
+      "handle": "@CNP_Laboratory",
+      "platform": "x",
+      "category": "skin",
+      "kind": "comment",
+      "product": "12월 올영세일 기념 베스트 앰플 깜짝 선물 — 프로폴리스/PDRN/TXA 앰플 중 원하는 앰플 추첨, 팔로우+RT+댓글",
+      "start": "2026-11-29",
+      "end": "2026-12-05",
+      "announce": "2026-12-05",
+      "winners": null,
+      "keywords": [
+        "팔로우",
+        "RT",
+        "원하는 앰플 댓글",
+        "인원 미표기"
+      ],
+      "origin": "https://x.com/CNP_Laboratory/status/2126970060388663345",
+      "apply": {
+        "url": "https://x.com/CNP_Laboratory/status/2126970060388663345"
+      },
+      "listed": "2026-11-29"
+    },
+    {
+      "id": "ev-mediheal-pad-doctor",
+      "brand": "메디힐",
+      "handle": "@mediheal_kr",
+      "platform": "x",
+      "category": "skin",
+      "kind": "gift",
+      "product": "마데카소사이드 흔적 패드 나만의 활용법 인용RT — 패드 박사상 1명(상장+1등키트) + 패드 석사상 3명(1등 패드 본품)",
+      "start": "2026-11-29",
+      "end": "2026-12-13",
+      "announce": "2026-12-14",
+      "winners": 4,
+      "keywords": [
+        "팔로우",
+        "인용RT",
+        "필수 해시태그"
+      ],
+      "origin": "https://x.com/mediheal_kr/status/2126919083698638921",
+      "apply": {
+        "url": "https://x.com/mediheal_kr/status/2126919083698638921"
+      },
+      "listed": "2026-11-29"
     }
   ]
 }
