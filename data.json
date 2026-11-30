@@ -1,73 +1,6 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "items": [
-    {
-      "id": "romand-duallip-peonycandy",
-      "brand": "롬앤",
-      "handle": "@romandyou",
-      "platform": "instagram",
-      "category": "lip",
-      "product": "NEW 커버 코팅 듀얼립 03 피오니 캔디 — 사전 체험단 (2027-01-11 올리브영 출시)",
-      "start": "2026-11-18",
-      "end": "2026-11-27",
-      "announce": "2026-12-03",
-      "winners": 200,
-      "keywords": [
-        "구글폼",
-        "SNS 후기",
-        "사전 스포일러 12/11~12/28"
-      ],
-      "origin": "https://www.instagram.com/p/DgByi9EgfeO/",
-      "apply": {
-        "url": "https://docs.google.com/forms/d/e/1FAIpQLSeeKxEssfo6fEjfBffmaEWbI1z2ZcbztEzsF7NYF2k_KcSNaQ/viewform"
-      },
-      "listed": "2026-11-22"
-    },
-    {
-      "id": "youngwonhee-bubble-mask",
-      "brand": "영원희",
-      "handle": "@youngwonhee_official",
-      "platform": "instagram",
-      "category": "skin",
-      "product": "노워시 버블 마스크 1종 본품 — 0원 포토리뷰 체험단",
-      "start": "2026-11-17",
-      "end": "2026-11-27",
-      "announce": "2026-12-01",
-      "winners": 20,
-      "keywords": [
-        "팔로우",
-        "좋아요",
-        "댓글",
-        "구글폼"
-      ],
-      "origin": "https://www.instagram.com/youngwonhee_official/p/Df1fOzlE-ma/",
-      "apply": {
-        "url": "https://forms.gle/LXTxLzbfFyKNzk83A"
-      },
-      "listed": "2026-11-20"
-    },
-    {
-      "id": "musinsa-49003",
-      "brand": "오드타입",
-      "handle": null,
-      "platform": "musinsa",
-      "category": "lip",
-      "product": "락시 젤리 틴트 8종",
-      "start": "2026-11-20",
-      "end": "2026-11-27",
-      "announce": "2026-11-30",
-      "winners": 10,
-      "keywords": [
-        "무신사 프리유저",
-        "제품 무료 제공",
-        "리뷰 12/04~12/18"
-      ],
-      "origin": "https://www.musinsa.com/preuser/events/49003",
-      "apply": {
-        "url": "https://www.musinsa.com/preuser/events/49003"
-      },
-      "listed": "2026-11-22"
-    },
     {
       "id": "stylec-165592",
       "brand": "맥스클리닉",
@@ -134,52 +67,6 @@
       "origin": "https://www.stylec.co.kr/trials/165589",
       "apply": {
         "url": "https://www.stylec.co.kr/trials/165589"
-      },
-      "listed": "2026-11-22"
-    },
-    {
-      "id": "stylec-165287",
-      "brand": "쎄라(XE-LHA)",
-      "handle": "@xelha_official",
-      "platform": "stylec",
-      "category": "skin",
-      "product": "5GF 리셋 크림 30ml",
-      "start": "2026-11-18",
-      "end": "2026-11-27",
-      "announce": "2026-12-01",
-      "winners": 35,
-      "keywords": [
-        "스타일씨",
-        "제공형",
-        "릴스",
-        "후기 12/13까지"
-      ],
-      "origin": "https://www.stylec.co.kr/trials/165287",
-      "apply": {
-        "url": "https://www.stylec.co.kr/trials/165287"
-      },
-      "listed": "2026-11-22"
-    },
-    {
-      "id": "stylec-165275",
-      "brand": "여티여티",
-      "handle": "@yeoti_yeoti",
-      "platform": "stylec",
-      "category": "skin",
-      "product": "엑토케어 마일드 선크림 50ml (SPF50+ PA++++)",
-      "start": "2026-11-18",
-      "end": "2026-11-27",
-      "announce": "2026-12-01",
-      "winners": 35,
-      "keywords": [
-        "스타일씨",
-        "제공형",
-        "릴스",
-        "후기 12/13까지"
-      ],
-      "origin": "https://www.stylec.co.kr/trials/165275",
-      "apply": {
-        "url": "https://www.stylec.co.kr/trials/165275"
       },
       "listed": "2026-11-22"
     },
@@ -1894,121 +1781,6 @@
       "listed": "2026-11-25"
     },
     {
-      "id": "stylec-167721",
-      "brand": "라디셀",
-      "handle": "@radicell",
-      "platform": "stylec",
-      "category": "skin",
-      "product": "어성초 수제비누",
-      "start": "2026-11-25",
-      "end": "2026-11-27",
-      "announce": "2026-11-29",
-      "winners": 10,
-      "keywords": [
-        "스타일씨",
-        "제공형",
-        "릴스",
-        "후기 12/06까지"
-      ],
-      "origin": "https://www.stylec.co.kr/trials/167721",
-      "apply": {
-        "url": "https://www.stylec.co.kr/trials/167721"
-      },
-      "listed": "2026-11-25"
-    },
-    {
-      "id": "stylec-167715",
-      "brand": "라디셀",
-      "handle": "@radicell",
-      "platform": "stylec",
-      "category": "skin",
-      "product": "화이트닝 원데이 톤업크림 30g",
-      "start": "2026-11-25",
-      "end": "2026-11-27",
-      "announce": "2026-11-29",
-      "winners": 10,
-      "keywords": [
-        "스타일씨",
-        "제공형",
-        "릴스",
-        "후기 12/06까지"
-      ],
-      "origin": "https://www.stylec.co.kr/trials/167715",
-      "apply": {
-        "url": "https://www.stylec.co.kr/trials/167715"
-      },
-      "listed": "2026-11-25"
-    },
-    {
-      "id": "stylec-167708",
-      "brand": "라디셀",
-      "handle": "@radicell",
-      "platform": "stylec",
-      "category": "skin",
-      "product": "악어오일 하이드로겔 마스크 5매입",
-      "start": "2026-11-25",
-      "end": "2026-11-27",
-      "announce": "2026-11-29",
-      "winners": 10,
-      "keywords": [
-        "스타일씨",
-        "제공형",
-        "릴스",
-        "후기 12/06까지"
-      ],
-      "origin": "https://www.stylec.co.kr/trials/167708",
-      "apply": {
-        "url": "https://www.stylec.co.kr/trials/167708"
-      },
-      "listed": "2026-11-25"
-    },
-    {
-      "id": "stylec-167697",
-      "brand": "라디셀",
-      "handle": "@radicell",
-      "platform": "stylec",
-      "category": "skin",
-      "product": "악어오일 퍼스트 에센스 100ml",
-      "start": "2026-11-25",
-      "end": "2026-11-27",
-      "announce": "2026-11-29",
-      "winners": 10,
-      "keywords": [
-        "스타일씨",
-        "제공형",
-        "릴스",
-        "후기 12/06까지"
-      ],
-      "origin": "https://www.stylec.co.kr/trials/167697",
-      "apply": {
-        "url": "https://www.stylec.co.kr/trials/167697"
-      },
-      "listed": "2026-11-25"
-    },
-    {
-      "id": "stylec-167692",
-      "brand": "라디셀",
-      "handle": "@radicell",
-      "platform": "stylec",
-      "category": "skin",
-      "product": "악어오일 크림 50ml",
-      "start": "2026-11-25",
-      "end": "2026-11-27",
-      "announce": "2026-11-29",
-      "winners": 10,
-      "keywords": [
-        "스타일씨",
-        "제공형",
-        "릴스",
-        "후기 12/06까지"
-      ],
-      "origin": "https://www.stylec.co.kr/trials/167692",
-      "apply": {
-        "url": "https://www.stylec.co.kr/trials/167692"
-      },
-      "listed": "2026-11-25"
-    },
-    {
       "id": "stylec-167657",
       "brand": "센텔라모어",
       "handle": "@centellamore_official",
@@ -2143,29 +1915,6 @@
       "origin": "https://www.stylec.co.kr/trials/167366",
       "apply": {
         "url": "https://www.stylec.co.kr/trials/167366"
-      },
-      "listed": "2026-11-25"
-    },
-    {
-      "id": "stylec-166888",
-      "brand": "에센셜스킨랩",
-      "handle": "@essential_skinlab",
-      "platform": "stylec",
-      "category": "skin",
-      "product": "스킨 롱제비티 인텐시브 핸드케어 세트 (핸드마스크팩 5매+핸드크림 50ml)",
-      "start": "2026-11-24",
-      "end": "2026-11-27",
-      "announce": "2026-11-29",
-      "winners": 20,
-      "keywords": [
-        "스타일씨",
-        "제공형",
-        "인스타그램",
-        "후기 12/06까지"
-      ],
-      "origin": "https://www.stylec.co.kr/trials/166888",
-      "apply": {
-        "url": "https://www.stylec.co.kr/trials/166888"
       },
       "listed": "2026-11-25"
     },
@@ -4473,6 +4222,886 @@
         "url": "https://docs.google.com/forms/d/e/1FAIpQLScyWhwYNISklQT4GEPNKonDFzN6QfxHctg_5SEaD8nErw7Zsw/viewform"
       },
       "listed": "2026-11-29"
+    },
+    {
+      "id": "musinsa-50759",
+      "brand": "퍼세이",
+      "handle": null,
+      "platform": "musinsa",
+      "category": "skin",
+      "product": "글레이징 세럼",
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "announce": "2026-12-08",
+      "winners": 10,
+      "keywords": [
+        "무신사 프리유저",
+        "제품 무료 제공",
+        "리뷰 12/12~12/26"
+      ],
+      "origin": "https://www.musinsa.com/preuser/events/50759",
+      "apply": {
+        "url": "https://www.musinsa.com/preuser/events/50759"
+      },
+      "listed": "2026-11-30"
+    },
+    {
+      "id": "musinsa-50753",
+      "brand": "르샤트라1802",
+      "handle": null,
+      "platform": "musinsa",
+      "category": "hair",
+      "product": "루미에 에센스",
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "announce": "2026-12-08",
+      "winners": 30,
+      "keywords": [
+        "무신사 프리유저",
+        "제품 무료 제공",
+        "리뷰 12/12~12/26"
+      ],
+      "origin": "https://www.musinsa.com/preuser/events/50753",
+      "apply": {
+        "url": "https://www.musinsa.com/preuser/events/50753"
+      },
+      "listed": "2026-11-30"
+    },
+    {
+      "id": "musinsa-50752",
+      "brand": "피캄",
+      "handle": null,
+      "platform": "musinsa",
+      "category": "skin",
+      "product": "홀리바질 그린캡슐 팩투폼 클렌저",
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "announce": "2026-12-08",
+      "winners": 10,
+      "keywords": [
+        "무신사 프리유저",
+        "제품 무료 제공",
+        "리뷰 12/12~12/26"
+      ],
+      "origin": "https://www.musinsa.com/preuser/events/50752",
+      "apply": {
+        "url": "https://www.musinsa.com/preuser/events/50752"
+      },
+      "listed": "2026-11-30"
+    },
+    {
+      "id": "musinsa-50748",
+      "brand": "피캄",
+      "handle": null,
+      "platform": "musinsa",
+      "category": "skin",
+      "product": "베리어사이클 토너패드 60매",
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "announce": "2026-12-08",
+      "winners": 10,
+      "keywords": [
+        "무신사 프리유저",
+        "제품 무료 제공",
+        "리뷰 12/12~12/26"
+      ],
+      "origin": "https://www.musinsa.com/preuser/events/50748",
+      "apply": {
+        "url": "https://www.musinsa.com/preuser/events/50748"
+      },
+      "listed": "2026-11-30"
+    },
+    {
+      "id": "musinsa-50747",
+      "brand": "에콜린",
+      "handle": null,
+      "platform": "musinsa",
+      "category": "lip",
+      "product": "퀘르세타이드 비비크림",
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "announce": "2026-12-08",
+      "winners": 20,
+      "keywords": [
+        "무신사 프리유저",
+        "제품 무료 제공",
+        "리뷰 12/12~12/26"
+      ],
+      "origin": "https://www.musinsa.com/preuser/events/50747",
+      "apply": {
+        "url": "https://www.musinsa.com/preuser/events/50747"
+      },
+      "listed": "2026-11-30"
+    },
+    {
+      "id": "musinsa-50746",
+      "brand": "멜브",
+      "handle": null,
+      "platform": "musinsa",
+      "category": "lip",
+      "product": "슈가 퍼프 블러쉬",
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "announce": "2026-12-08",
+      "winners": 10,
+      "keywords": [
+        "무신사 프리유저",
+        "제품 무료 제공",
+        "리뷰 12/12~12/26"
+      ],
+      "origin": "https://www.musinsa.com/preuser/events/50746",
+      "apply": {
+        "url": "https://www.musinsa.com/preuser/events/50746"
+      },
+      "listed": "2026-11-30"
+    },
+    {
+      "id": "musinsa-50745",
+      "brand": "멜브",
+      "handle": null,
+      "platform": "musinsa",
+      "category": "skin",
+      "product": "듀이 젤리 하이드레이팅 미스트",
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "announce": "2026-12-08",
+      "winners": 15,
+      "keywords": [
+        "무신사 프리유저",
+        "제품 무료 제공",
+        "리뷰 12/12~12/26"
+      ],
+      "origin": "https://www.musinsa.com/preuser/events/50745",
+      "apply": {
+        "url": "https://www.musinsa.com/preuser/events/50745"
+      },
+      "listed": "2026-11-30"
+    },
+    {
+      "id": "musinsa-50744",
+      "brand": "피캄",
+      "handle": null,
+      "platform": "musinsa",
+      "category": "skin",
+      "product": "피캄 클리어 프로",
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "announce": "2026-12-08",
+      "winners": 5,
+      "keywords": [
+        "무신사 프리유저",
+        "제품 무료 제공",
+        "리뷰 12/12~12/26"
+      ],
+      "origin": "https://www.musinsa.com/preuser/events/50744",
+      "apply": {
+        "url": "https://www.musinsa.com/preuser/events/50744"
+      },
+      "listed": "2026-11-30"
+    },
+    {
+      "id": "musinsa-50723",
+      "brand": "닥터유아유아",
+      "handle": null,
+      "platform": "musinsa",
+      "category": "skin",
+      "product": "PDRN 바운스 리턴 캡슐 앰플 + 톤업크림 증정 세트",
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "announce": "2026-12-08",
+      "winners": 50,
+      "keywords": [
+        "무신사 프리유저",
+        "제품 무료 제공",
+        "리뷰 12/12~12/26"
+      ],
+      "origin": "https://www.musinsa.com/preuser/events/50723",
+      "apply": {
+        "url": "https://www.musinsa.com/preuser/events/50723"
+      },
+      "listed": "2026-11-30"
+    },
+    {
+      "id": "musinsa-50715",
+      "brand": "하루휴가",
+      "handle": null,
+      "platform": "musinsa",
+      "category": "multi",
+      "product": "문화유산 6종 선물세트",
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "announce": "2026-12-08",
+      "winners": 10,
+      "keywords": [
+        "무신사 프리유저",
+        "제품 무료 제공",
+        "리뷰 12/12~12/26"
+      ],
+      "origin": "https://www.musinsa.com/preuser/events/50715",
+      "apply": {
+        "url": "https://www.musinsa.com/preuser/events/50715"
+      },
+      "listed": "2026-11-30"
+    },
+    {
+      "id": "musinsa-50713",
+      "brand": "비리얼비유",
+      "handle": null,
+      "platform": "musinsa",
+      "category": "fragrance",
+      "product": "멀티퍼퓸 카르마에센스 히노키숲 섬유향수 15ml",
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "announce": "2026-12-08",
+      "winners": 5,
+      "keywords": [
+        "무신사 프리유저",
+        "제품 무료 제공",
+        "리뷰 12/12~12/26"
+      ],
+      "origin": "https://www.musinsa.com/preuser/events/50713",
+      "apply": {
+        "url": "https://www.musinsa.com/preuser/events/50713"
+      },
+      "listed": "2026-11-30"
+    },
+    {
+      "id": "musinsa-50712",
+      "brand": "비리얼비유",
+      "handle": null,
+      "platform": "musinsa",
+      "category": "fragrance",
+      "product": "아로마 멀티 퍼퓸 15ml (5종 택1)",
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "announce": "2026-12-08",
+      "winners": 5,
+      "keywords": [
+        "무신사 프리유저",
+        "제품 무료 제공",
+        "리뷰 12/12~12/26"
+      ],
+      "origin": "https://www.musinsa.com/preuser/events/50712",
+      "apply": {
+        "url": "https://www.musinsa.com/preuser/events/50712"
+      },
+      "listed": "2026-11-30"
+    },
+    {
+      "id": "musinsa-50710",
+      "brand": "레이비",
+      "handle": null,
+      "platform": "musinsa",
+      "category": "hair",
+      "product": "산양유 헤어&바디미스트 100ml",
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "announce": "2026-12-08",
+      "winners": 30,
+      "keywords": [
+        "무신사 프리유저",
+        "제품 무료 제공",
+        "리뷰 12/12~12/26"
+      ],
+      "origin": "https://www.musinsa.com/preuser/events/50710",
+      "apply": {
+        "url": "https://www.musinsa.com/preuser/events/50710"
+      },
+      "listed": "2026-11-30"
+    },
+    {
+      "id": "musinsa-50704",
+      "brand": "뉴리클",
+      "handle": null,
+      "platform": "musinsa",
+      "category": "lip",
+      "product": "하이드로검 프라이밍 그립 도즈 30ml",
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "announce": "2026-12-08",
+      "winners": 30,
+      "keywords": [
+        "무신사 프리유저",
+        "제품 무료 제공",
+        "리뷰 12/12~12/26"
+      ],
+      "origin": "https://www.musinsa.com/preuser/events/50704",
+      "apply": {
+        "url": "https://www.musinsa.com/preuser/events/50704"
+      },
+      "listed": "2026-11-30"
+    },
+    {
+      "id": "musinsa-50698",
+      "brand": "리쎄덤",
+      "handle": null,
+      "platform": "musinsa",
+      "category": "skin",
+      "product": "베타 카밍 24 아워 스킨 베리어 밤",
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "announce": "2026-12-08",
+      "winners": 10,
+      "keywords": [
+        "무신사 프리유저",
+        "제품 무료 제공",
+        "리뷰 12/12~12/26"
+      ],
+      "origin": "https://www.musinsa.com/preuser/events/50698",
+      "apply": {
+        "url": "https://www.musinsa.com/preuser/events/50698"
+      },
+      "listed": "2026-11-30"
+    },
+    {
+      "id": "musinsa-50697",
+      "brand": "리쎄덤",
+      "handle": null,
+      "platform": "musinsa",
+      "category": "lip",
+      "product": "펩티드 리페어 립 세럼",
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "announce": "2026-12-08",
+      "winners": 10,
+      "keywords": [
+        "무신사 프리유저",
+        "제품 무료 제공",
+        "리뷰 12/12~12/26"
+      ],
+      "origin": "https://www.musinsa.com/preuser/events/50697",
+      "apply": {
+        "url": "https://www.musinsa.com/preuser/events/50697"
+      },
+      "listed": "2026-11-30"
+    },
+    {
+      "id": "musinsa-50695",
+      "brand": "리쎄덤",
+      "handle": null,
+      "platform": "musinsa",
+      "category": "skin",
+      "product": "펩티드 리페어 크림",
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "announce": "2026-12-08",
+      "winners": 10,
+      "keywords": [
+        "무신사 프리유저",
+        "제품 무료 제공",
+        "리뷰 12/12~12/26"
+      ],
+      "origin": "https://www.musinsa.com/preuser/events/50695",
+      "apply": {
+        "url": "https://www.musinsa.com/preuser/events/50695"
+      },
+      "listed": "2026-11-30"
+    },
+    {
+      "id": "musinsa-50688",
+      "brand": "블랙하비",
+      "handle": null,
+      "platform": "musinsa",
+      "category": "fragrance",
+      "product": "조향사 pick 4ml 고농축 드레스퍼퓸 랜덤박스 (5pack)",
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "announce": "2026-12-08",
+      "winners": 40,
+      "keywords": [
+        "무신사 프리유저",
+        "제품 무료 제공",
+        "리뷰 12/12~12/26"
+      ],
+      "origin": "https://www.musinsa.com/preuser/events/50688",
+      "apply": {
+        "url": "https://www.musinsa.com/preuser/events/50688"
+      },
+      "listed": "2026-11-30"
+    },
+    {
+      "id": "musinsa-50682",
+      "brand": "파우치24",
+      "handle": null,
+      "platform": "musinsa",
+      "category": "multi",
+      "product": "몰튼 블랙슈가 스크럽 115g",
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "announce": "2026-12-08",
+      "winners": 10,
+      "keywords": [
+        "무신사 프리유저",
+        "제품 무료 제공",
+        "리뷰 12/12~12/26"
+      ],
+      "origin": "https://www.musinsa.com/preuser/events/50682",
+      "apply": {
+        "url": "https://www.musinsa.com/preuser/events/50682"
+      },
+      "listed": "2026-11-30"
+    },
+    {
+      "id": "musinsa-50681",
+      "brand": "파우치24",
+      "handle": null,
+      "platform": "musinsa",
+      "category": "skin",
+      "product": "슬로우 클렌징 셔벗(클렌징밤) 100g",
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "announce": "2026-12-08",
+      "winners": 10,
+      "keywords": [
+        "무신사 프리유저",
+        "제품 무료 제공",
+        "리뷰 12/12~12/26"
+      ],
+      "origin": "https://www.musinsa.com/preuser/events/50681",
+      "apply": {
+        "url": "https://www.musinsa.com/preuser/events/50681"
+      },
+      "listed": "2026-11-30"
+    },
+    {
+      "id": "musinsa-50680",
+      "brand": "파우치24",
+      "handle": null,
+      "platform": "musinsa",
+      "category": "skin",
+      "product": "실크 카밍 필링 젤 100g",
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "announce": "2026-12-08",
+      "winners": 10,
+      "keywords": [
+        "무신사 프리유저",
+        "제품 무료 제공",
+        "리뷰 12/12~12/26"
+      ],
+      "origin": "https://www.musinsa.com/preuser/events/50680",
+      "apply": {
+        "url": "https://www.musinsa.com/preuser/events/50680"
+      },
+      "listed": "2026-11-30"
+    },
+    {
+      "id": "musinsa-50679",
+      "brand": "파우치24",
+      "handle": null,
+      "platform": "musinsa",
+      "category": "skin",
+      "product": "리파인드 UV포뮬러 혼합자차 수분 선크림 50ml",
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "announce": "2026-12-08",
+      "winners": 10,
+      "keywords": [
+        "무신사 프리유저",
+        "제품 무료 제공",
+        "리뷰 12/12~12/26"
+      ],
+      "origin": "https://www.musinsa.com/preuser/events/50679",
+      "apply": {
+        "url": "https://www.musinsa.com/preuser/events/50679"
+      },
+      "listed": "2026-11-30"
+    },
+    {
+      "id": "musinsa-50674",
+      "brand": "몽클로스",
+      "handle": null,
+      "platform": "musinsa",
+      "category": "hair",
+      "product": "케라틴 본딩 헤어팩 트리트먼트 180ml",
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "announce": "2026-12-08",
+      "winners": 20,
+      "keywords": [
+        "무신사 프리유저",
+        "제품 무료 제공",
+        "리뷰 12/12~12/26"
+      ],
+      "origin": "https://www.musinsa.com/preuser/events/50674",
+      "apply": {
+        "url": "https://www.musinsa.com/preuser/events/50674"
+      },
+      "listed": "2026-11-30"
+    },
+    {
+      "id": "musinsa-50668",
+      "brand": "뉴뉴",
+      "handle": null,
+      "platform": "musinsa",
+      "category": "multi",
+      "product": "샤를33 네놀리 바디로션",
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "announce": "2026-12-08",
+      "winners": 5,
+      "keywords": [
+        "무신사 프리유저",
+        "제품 무료 제공",
+        "리뷰 12/12~12/26"
+      ],
+      "origin": "https://www.musinsa.com/preuser/events/50668",
+      "apply": {
+        "url": "https://www.musinsa.com/preuser/events/50668"
+      },
+      "listed": "2026-11-30"
+    },
+    {
+      "id": "musinsa-50663",
+      "brand": "더블유랩",
+      "handle": null,
+      "platform": "musinsa",
+      "category": "skin",
+      "product": "워터핏 스파클링 버블 메이크업 클렌져 200g",
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "announce": "2026-12-08",
+      "winners": 5,
+      "keywords": [
+        "무신사 프리유저",
+        "제품 무료 제공",
+        "리뷰 12/12~12/26"
+      ],
+      "origin": "https://www.musinsa.com/preuser/events/50663",
+      "apply": {
+        "url": "https://www.musinsa.com/preuser/events/50663"
+      },
+      "listed": "2026-11-30"
+    },
+    {
+      "id": "musinsa-50660",
+      "brand": "아이유닉",
+      "handle": null,
+      "platform": "musinsa",
+      "category": "skin",
+      "product": "베타글루칸 3X 베리어 크림 50ml",
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "announce": "2026-12-08",
+      "winners": 30,
+      "keywords": [
+        "무신사 프리유저",
+        "제품 무료 제공",
+        "리뷰 12/12~12/26"
+      ],
+      "origin": "https://www.musinsa.com/preuser/events/50660",
+      "apply": {
+        "url": "https://www.musinsa.com/preuser/events/50660"
+      },
+      "listed": "2026-11-30"
+    },
+    {
+      "id": "musinsa-50649",
+      "brand": "모델로",
+      "handle": null,
+      "platform": "musinsa",
+      "category": "skin",
+      "product": "자외선 차단 풀커버 썬패치 1세트 4회분",
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "announce": "2026-12-08",
+      "winners": 5,
+      "keywords": [
+        "무신사 프리유저",
+        "제품 무료 제공",
+        "리뷰 12/12~12/26"
+      ],
+      "origin": "https://www.musinsa.com/preuser/events/50649",
+      "apply": {
+        "url": "https://www.musinsa.com/preuser/events/50649"
+      },
+      "listed": "2026-11-30"
+    },
+    {
+      "id": "musinsa-50633",
+      "brand": "무이랩",
+      "handle": null,
+      "platform": "musinsa",
+      "category": "skin",
+      "product": "히알루론산 페이셜 버블 클렌저",
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "announce": "2026-12-08",
+      "winners": 30,
+      "keywords": [
+        "무신사 프리유저",
+        "제품 무료 제공",
+        "리뷰 12/12~12/26"
+      ],
+      "origin": "https://www.musinsa.com/preuser/events/50633",
+      "apply": {
+        "url": "https://www.musinsa.com/preuser/events/50633"
+      },
+      "listed": "2026-11-30"
+    },
+    {
+      "id": "musinsa-50632",
+      "brand": "닷츠",
+      "handle": null,
+      "platform": "musinsa",
+      "category": "lip",
+      "product": "코튼 블러 틴트 6컬러",
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "announce": "2026-12-08",
+      "winners": 30,
+      "keywords": [
+        "무신사 프리유저",
+        "제품 무료 제공",
+        "리뷰 12/12~12/26"
+      ],
+      "origin": "https://www.musinsa.com/preuser/events/50632",
+      "apply": {
+        "url": "https://www.musinsa.com/preuser/events/50632"
+      },
+      "listed": "2026-11-30"
+    },
+    {
+      "id": "musinsa-50631",
+      "brand": "리제서",
+      "handle": null,
+      "platform": "musinsa",
+      "category": "lip",
+      "product": "멜팅 밤 치크 3컬러",
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "announce": "2026-12-08",
+      "winners": 30,
+      "keywords": [
+        "무신사 프리유저",
+        "제품 무료 제공",
+        "리뷰 12/12~12/26"
+      ],
+      "origin": "https://www.musinsa.com/preuser/events/50631",
+      "apply": {
+        "url": "https://www.musinsa.com/preuser/events/50631"
+      },
+      "listed": "2026-11-30"
+    },
+    {
+      "id": "musinsa-50628",
+      "brand": "디퍼",
+      "handle": null,
+      "platform": "musinsa",
+      "category": "skin",
+      "product": "소이큐브 엑소리페어 세럼 50ml 2EA",
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "announce": "2026-12-08",
+      "winners": 50,
+      "keywords": [
+        "무신사 프리유저",
+        "제품 무료 제공",
+        "리뷰 12/12~12/26"
+      ],
+      "origin": "https://www.musinsa.com/preuser/events/50628",
+      "apply": {
+        "url": "https://www.musinsa.com/preuser/events/50628"
+      },
+      "listed": "2026-11-30"
+    },
+    {
+      "id": "musinsa-50627",
+      "brand": "디퍼",
+      "handle": null,
+      "platform": "musinsa",
+      "category": "skin",
+      "product": "소이큐브 엑소리페어 팩투폼 클렌저 120ml 2EA",
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "announce": "2026-12-08",
+      "winners": 50,
+      "keywords": [
+        "무신사 프리유저",
+        "제품 무료 제공",
+        "리뷰 12/12~12/26"
+      ],
+      "origin": "https://www.musinsa.com/preuser/events/50627",
+      "apply": {
+        "url": "https://www.musinsa.com/preuser/events/50627"
+      },
+      "listed": "2026-11-30"
+    },
+    {
+      "id": "musinsa-50626",
+      "brand": "디퍼",
+      "handle": null,
+      "platform": "musinsa",
+      "category": "skin",
+      "product": "히알큐브 플러딩 클렌징 폼 150ml 2EA",
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "announce": "2026-12-08",
+      "winners": 50,
+      "keywords": [
+        "무신사 프리유저",
+        "제품 무료 제공",
+        "리뷰 12/12~12/26"
+      ],
+      "origin": "https://www.musinsa.com/preuser/events/50626",
+      "apply": {
+        "url": "https://www.musinsa.com/preuser/events/50626"
+      },
+      "listed": "2026-11-30"
+    },
+    {
+      "id": "musinsa-50625",
+      "brand": "디퍼",
+      "handle": null,
+      "platform": "musinsa",
+      "category": "skin",
+      "product": "히알큐브 플러딩 크림 100ml 2EA",
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "announce": "2026-12-08",
+      "winners": 50,
+      "keywords": [
+        "무신사 프리유저",
+        "제품 무료 제공",
+        "리뷰 12/12~12/26"
+      ],
+      "origin": "https://www.musinsa.com/preuser/events/50625",
+      "apply": {
+        "url": "https://www.musinsa.com/preuser/events/50625"
+      },
+      "listed": "2026-11-30"
+    },
+    {
+      "id": "musinsa-50618",
+      "brand": "블코",
+      "handle": null,
+      "platform": "musinsa",
+      "category": "lip",
+      "product": "테디베어 비건 스틱 립밤 301 + 마벨라 립 에센스 립밤 202 세트",
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "announce": "2026-12-08",
+      "winners": 10,
+      "keywords": [
+        "무신사 프리유저",
+        "제품 무료 제공",
+        "리뷰 12/12~12/26"
+      ],
+      "origin": "https://www.musinsa.com/preuser/events/50618",
+      "apply": {
+        "url": "https://www.musinsa.com/preuser/events/50618"
+      },
+      "listed": "2026-11-30"
+    },
+    {
+      "id": "musinsa-50516",
+      "brand": "아씬",
+      "handle": null,
+      "platform": "musinsa",
+      "category": "multi",
+      "product": "러브 앤 러브 페미닌 클렌져 150ml",
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "announce": "2026-12-08",
+      "winners": 10,
+      "keywords": [
+        "무신사 프리유저",
+        "제품 무료 제공",
+        "리뷰 12/12~12/26"
+      ],
+      "origin": "https://www.musinsa.com/preuser/events/50516",
+      "apply": {
+        "url": "https://www.musinsa.com/preuser/events/50516"
+      },
+      "listed": "2026-11-30"
+    },
+    {
+      "id": "musinsa-50338",
+      "brand": "르버브",
+      "handle": null,
+      "platform": "musinsa",
+      "category": "fragrance",
+      "product": "파인 가든 카밍 바디미스트",
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "announce": "2026-12-08",
+      "winners": 10,
+      "keywords": [
+        "무신사 프리유저",
+        "제품 무료 제공",
+        "리뷰 12/12~12/26"
+      ],
+      "origin": "https://www.musinsa.com/preuser/events/50338",
+      "apply": {
+        "url": "https://www.musinsa.com/preuser/events/50338"
+      },
+      "listed": "2026-11-30"
+    },
+    {
+      "id": "musinsa-50337",
+      "brand": "르버브",
+      "handle": null,
+      "platform": "musinsa",
+      "category": "multi",
+      "product": "파인 가든 카밍 바디워시",
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "announce": "2026-12-08",
+      "winners": 10,
+      "keywords": [
+        "무신사 프리유저",
+        "제품 무료 제공",
+        "리뷰 12/12~12/26"
+      ],
+      "origin": "https://www.musinsa.com/preuser/events/50337",
+      "apply": {
+        "url": "https://www.musinsa.com/preuser/events/50337"
+      },
+      "listed": "2026-11-30"
+    },
+    {
+      "id": "musinsa-50336",
+      "brand": "르버브",
+      "handle": null,
+      "platform": "musinsa",
+      "category": "multi",
+      "product": "파인 가든 카밍 바디로션",
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "announce": "2026-12-08",
+      "winners": 10,
+      "keywords": [
+        "무신사 프리유저",
+        "제품 무료 제공",
+        "리뷰 12/12~12/26"
+      ],
+      "origin": "https://www.musinsa.com/preuser/events/50336",
+      "apply": {
+        "url": "https://www.musinsa.com/preuser/events/50336"
+      },
+      "listed": "2026-11-30"
+    },
+    {
+      "id": "musinsa-50214",
+      "brand": "브이티코스메틱",
+      "handle": null,
+      "platform": "musinsa",
+      "category": "lip",
+      "product": "리들샷 컬러/글리터 립 플럼퍼 4종 중 택1",
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "announce": "2026-12-08",
+      "winners": 40,
+      "keywords": [
+        "무신사 프리유저",
+        "제품 무료 제공",
+        "리뷰 12/12~12/26"
+      ],
+      "origin": "https://www.musinsa.com/preuser/events/50214",
+      "apply": {
+        "url": "https://www.musinsa.com/preuser/events/50214"
+      },
+      "listed": "2026-11-30"
     }
   ],
   "events": [
