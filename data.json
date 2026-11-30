@@ -5817,6 +5817,99 @@
         "url": "https://x.com/mediheal_kr/status/2126919083698638921"
       },
       "listed": "2026-11-29"
+    },
+    {
+      "id": "ev-anua-dry-box-rt",
+      "brand": "아누아",
+      "handle": "@anua_kr",
+      "platform": "x",
+      "category": "skin",
+      "kind": "gift",
+      "product": "아누아박스 건성 타입(30만원 상당 PDRN 구성) — 5명, 팔로우+RT",
+      "start": "2026-11-28",
+      "end": "2026-12-04",
+      "announce": "2026-12-04",
+      "winners": 5,
+      "keywords": [
+        "팔로우",
+        "RT",
+        "마감일 미표기·당발 12/04"
+      ],
+      "origin": "https://x.com/anua_kr/status/2126496298971091373",
+      "apply": {
+        "url": "https://x.com/anua_kr/status/2126496298971091373"
+      },
+      "listed": "2026-11-30"
+    },
+    {
+      "id": "ev-essentera-rt",
+      "brand": "에센테라",
+      "handle": "@essentera_kr",
+      "platform": "x",
+      "category": "hair",
+      "kind": "gift",
+      "product": "브랜드 계정 복구 기념 — 에센테라 탈모 샴푸 5명, 팔로우+RT",
+      "start": "2026-11-30",
+      "end": "2026-12-07",
+      "announce": "2026-12-07",
+      "winners": 5,
+      "keywords": [
+        "팔로우",
+        "RT",
+        "마감일 미표기·당발 12/07 오전"
+      ],
+      "origin": "https://x.com/essentera_kr/status/2127295538668372005",
+      "apply": {
+        "url": "https://x.com/essentera_kr/status/2127295538668372005"
+      },
+      "listed": "2026-11-30"
+    },
+    {
+      "id": "ev-biodance-advent-day1",
+      "brand": "바이오던스",
+      "handle": "@biodance_korea",
+      "platform": "x",
+      "category": "skin",
+      "kind": "gift",
+      "product": "어드벤트 캘린더 DAY 1 — 올영 어워즈 콜라겐 겔마스크 기획세트 7명, RT+하트",
+      "start": "2026-11-30",
+      "end": "2026-12-04",
+      "announce": null,
+      "winners": 7,
+      "keywords": [
+        "RT",
+        "하트",
+        "당발 12월 둘째 주",
+        "데일리 라운드 진행"
+      ],
+      "origin": "https://x.com/biodance_korea/status/2127190876917268559",
+      "apply": {
+        "url": "https://x.com/biodance_korea/status/2127190876917268559"
+      },
+      "listed": "2026-11-30"
+    },
+    {
+      "id": "ev-pongdang-oysale",
+      "brand": "퐁당",
+      "handle": "@pongdang_kr",
+      "platform": "x",
+      "category": "skin",
+      "kind": "comment",
+      "product": "올영세일 인기셀러 3종 중 택1 — 3명, RT+제품 선택 댓글",
+      "start": "2026-11-29",
+      "end": "2026-12-07",
+      "announce": "2026-12-07",
+      "winners": 3,
+      "keywords": [
+        "RT",
+        "제품 선택 댓글",
+        "마감일 미표기·당발 12/07"
+      ],
+      "origin": "https://x.com/pongdang_kr/status/2126888889688244375",
+      "apply": {
+        "url": "https://x.com/pongdang_kr/status/2126888889688244375"
+      },
+      "listed": "2026-11-30"
     }
   ]
 }
