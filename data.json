@@ -5910,6 +5910,52 @@
         "url": "https://x.com/pongdang_kr/status/2126888889688244375"
       },
       "listed": "2026-11-30"
+    },
+    {
+      "id": "ev-herbloom-combucha-rt",
+      "brand": "허블룸",
+      "handle": "@herbloom_kr",
+      "platform": "x",
+      "category": "skin",
+      "kind": "gift",
+      "product": "12월 올영세일 — 겨울 속건조 필수템 콤부차 세럼 5명, 팔로우+RT",
+      "start": "2026-11-30",
+      "end": "2026-12-03",
+      "announce": "2026-12-04",
+      "winners": 5,
+      "keywords": [
+        "팔로우",
+        "RT",
+        "올영세일"
+      ],
+      "origin": "https://x.com/herbloom_kr/status/2127222067720503767",
+      "apply": {
+        "url": "https://x.com/herbloom_kr/status/2127222067720503767"
+      },
+      "listed": "2026-11-30"
+    },
+    {
+      "id": "ev-kakaogift-tangleangel",
+      "brand": "탱글엔젤",
+      "handle": "@kakaotalkgift",
+      "platform": "x",
+      "category": "hair",
+      "kind": "gift",
+      "product": "카카오톡 선물하기 × 탱글엔젤 블랙에디션 브러쉬 정품 5명, RT+팔로우",
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "announce": "2026-12-07",
+      "winners": 5,
+      "keywords": [
+        "RT",
+        "팔로우",
+        "시즌 한정"
+      ],
+      "origin": "https://x.com/kakaotalkgift/status/2127221073410146806",
+      "apply": {
+        "url": "https://x.com/kakaotalkgift/status/2127221073410146806"
+      },
+      "listed": "2026-11-30"
     }
   ]
 }
