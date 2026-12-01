@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "items": [
   {
    "id": "stylec-165592",
@@ -1511,29 +1511,6 @@
    "listed": "2026-11-24"
   },
   {
-   "id": "stylec-166988",
-   "brand": "닥터토비아",
-   "handle": null,
-   "platform": "stylec",
-   "category": "hair",
-   "product": "모발 밀도 트리트먼트 250ml",
-   "start": "2026-11-24",
-   "end": "2026-11-28",
-   "announce": "2026-11-30",
-   "winners": 3,
-   "keywords": [
-    "스타일씨",
-    "제공형",
-    "릴스",
-    "후기 12/07까지"
-   ],
-   "origin": "https://www.stylec.co.kr/trials/166988",
-   "apply": {
-    "url": "https://www.stylec.co.kr/trials/166988"
-   },
-   "listed": "2026-11-24"
-  },
-  {
    "id": "dweather-allweather",
    "brand": "디웨더",
    "handle": "",
@@ -1552,53 +1529,6 @@
    "origin": "https://www.glowpick.com/events/15429",
    "apply": {
     "url": "https://www.glowpick.com/events/15429"
-   },
-   "listed": "2026-11-24"
-  },
-  {
-   "id": "stylec-166914",
-   "brand": "에센셜스킨랩",
-   "handle": null,
-   "platform": "stylec",
-   "category": "skin",
-   "product": "손 관리 리츄얼 스킨 롱제비티 인텐시브 핸드케어 세트 (핸드마스크팩 26g×5매 + 핸드크림 50ml) — 유튜브 숏츠 체험단 10명",
-   "start": "2026-11-24",
-   "end": "2026-11-28",
-   "announce": "2026-11-30",
-   "winners": 10,
-   "keywords": [
-    "스타일씨",
-    "제공형",
-    "유튜브 숏츠",
-    "후기 12/06까지"
-   ],
-   "origin": "https://www.stylec.co.kr/trials/166914",
-   "apply": {
-    "url": "https://www.stylec.co.kr/trials/166914"
-   },
-   "listed": "2026-11-24"
-  },
-  {
-   "id": "stylec-166990",
-   "brand": "닥터토비아",
-   "handle": null,
-   "platform": "stylec",
-   "category": "hair",
-   "product": "모발 밀도 트리트먼트 250ml — 유튜브 숏츠 체험단 3명 (+10,000C)",
-   "start": "2026-11-24",
-   "end": "2026-11-28",
-   "announce": "2026-11-30",
-   "winners": 3,
-   "keywords": [
-    "스타일씨",
-    "제공형",
-    "유튜브 숏츠",
-    "후기 12/07까지",
-    "+10,000C"
-   ],
-   "origin": "https://www.stylec.co.kr/trials/166990",
-   "apply": {
-    "url": "https://www.stylec.co.kr/trials/166990"
    },
    "listed": "2026-11-24"
   },
@@ -1691,27 +1621,6 @@
    "listed": "2026-11-25"
   },
   {
-   "id": "glowpick-15433",
-   "brand": "센슬",
-   "handle": null,
-   "platform": "glowpick",
-   "category": "lip",
-   "product": "퀵 틴트 7ml (19,000원) — 기대평 댓글 이벤트",
-   "start": "2026-11-25",
-   "end": "2026-11-28",
-   "announce": "2026-12-01",
-   "winners": 9,
-   "keywords": [
-    "글로우픽 리뷰 1개 작성 후 응모",
-    "기대평 댓글"
-   ],
-   "origin": "https://www.glowpick.com/events/15433",
-   "apply": {
-    "url": "https://www.glowpick.com/events/15433"
-   },
-   "listed": "2026-11-25"
-  },
-  {
    "id": "stylec-167695",
    "brand": "랩고니",
    "handle": null,
@@ -1777,75 +1686,6 @@
    "origin": "https://www.stylec.co.kr/trials/167761",
    "apply": {
     "url": "https://www.stylec.co.kr/trials/167761"
-   },
-   "listed": "2026-11-25"
-  },
-  {
-   "id": "stylec-167657",
-   "brand": "센텔라모어",
-   "handle": "@centellamore_official",
-   "platform": "stylec",
-   "category": "skin",
-   "product": "선세럼 50ml + 키링",
-   "start": "2026-11-25",
-   "end": "2026-11-28",
-   "announce": "2026-11-30",
-   "winners": 10,
-   "keywords": [
-    "스타일씨",
-    "제공형",
-    "네이버클립",
-    "후기 12/08까지"
-   ],
-   "origin": "https://www.stylec.co.kr/trials/167657",
-   "apply": {
-    "url": "https://www.stylec.co.kr/trials/167657"
-   },
-   "listed": "2026-11-25"
-  },
-  {
-   "id": "stylec-167656",
-   "brand": "센텔라모어",
-   "handle": "@centellamore_official",
-   "platform": "stylec",
-   "category": "skin",
-   "product": "선세럼 50ml + 키링",
-   "start": "2026-11-25",
-   "end": "2026-11-28",
-   "announce": "2026-11-30",
-   "winners": 10,
-   "keywords": [
-    "스타일씨",
-    "제공형",
-    "인스타그램",
-    "후기 12/08까지"
-   ],
-   "origin": "https://www.stylec.co.kr/trials/167656",
-   "apply": {
-    "url": "https://www.stylec.co.kr/trials/167656"
-   },
-   "listed": "2026-11-25"
-  },
-  {
-   "id": "stylec-167653",
-   "brand": "센텔라모어",
-   "handle": "@centellamore_official",
-   "platform": "stylec",
-   "category": "skin",
-   "product": "선세럼 50ml + 키링",
-   "start": "2026-11-25",
-   "end": "2026-11-28",
-   "announce": "2026-11-30",
-   "winners": 5,
-   "keywords": [
-    "스타일씨",
-    "제공형",
-    "릴스",
-    "후기 12/08까지"
-   ],
-   "origin": "https://www.stylec.co.kr/trials/167653",
-   "apply": {
-    "url": "https://www.stylec.co.kr/trials/167653"
    },
    "listed": "2026-11-25"
   },
@@ -4016,29 +3856,6 @@
    "listed": "2026-11-27"
   },
   {
-   "id": "stylec-168388",
-   "brand": "디피어",
-   "handle": null,
-   "platform": "stylec",
-   "category": "hair",
-   "product": "퍼퓸 노워시 드라이 샴푸티슈 20매",
-   "start": "2026-11-27",
-   "end": "2026-11-28",
-   "announce": "2026-11-30",
-   "winners": 10,
-   "keywords": [
-    "스타일씨",
-    "제공형",
-    "유튜브 숏츠",
-    "후기 11/30~12/07"
-   ],
-   "origin": "https://www.stylec.co.kr/trials/168388",
-   "apply": {
-    "url": "https://www.stylec.co.kr/trials/168388"
-   },
-   "listed": "2026-11-27"
-  },
-  {
    "id": "stylec-168391",
    "brand": "메이영",
    "handle": null,
@@ -4058,29 +3875,6 @@
    "origin": "https://www.stylec.co.kr/trials/168391",
    "apply": {
     "url": "https://www.stylec.co.kr/trials/168391"
-   },
-   "listed": "2026-11-27"
-  },
-  {
-   "id": "stylec-168392",
-   "brand": "디피어",
-   "handle": null,
-   "platform": "stylec",
-   "category": "hair",
-   "product": "노워시 트리트먼트",
-   "start": "2026-11-27",
-   "end": "2026-11-28",
-   "announce": "2026-11-30",
-   "winners": 10,
-   "keywords": [
-    "스타일씨",
-    "제공형",
-    "유튜브 숏츠",
-    "후기 11/30~12/07"
-   ],
-   "origin": "https://www.stylec.co.kr/trials/168392",
-   "apply": {
-    "url": "https://www.stylec.co.kr/trials/168392"
    },
    "listed": "2026-11-27"
   },
@@ -5146,6 +4940,407 @@
     "url": "https://www.stylec.co.kr/trials/169189"
    },
    "listed": "2026-11-30"
+  },
+  {
+   "id": "musinsa-50816",
+   "brand": "엘티 피버",
+   "handle": null,
+   "platform": "musinsa",
+   "category": "fragrance",
+   "product": "베스트셀러 디스커버리 샘플 2종 (EDP 2mL × 2종)",
+   "start": "2026-12-01",
+   "end": "2026-12-07",
+   "announce": "2026-12-09",
+   "winners": 20,
+   "keywords": [
+    "무신사 프리유저",
+    "제품 무료 제공",
+    "리뷰 12/13~12/27"
+   ],
+   "origin": "https://www.musinsa.com/preuser/events/50816",
+   "apply": {
+    "url": "https://www.musinsa.com/preuser/events/50816"
+   },
+   "listed": "2026-12-01"
+  },
+  {
+   "id": "musinsa-50815",
+   "brand": "아데시",
+   "handle": null,
+   "platform": "musinsa",
+   "category": "skin",
+   "product": "블랙 펄 PDRN 네오 세럼",
+   "start": "2026-12-01",
+   "end": "2026-12-07",
+   "announce": "2026-12-09",
+   "winners": 20,
+   "keywords": [
+    "무신사 프리유저",
+    "제품 무료 제공",
+    "리뷰 12/13~12/27"
+   ],
+   "origin": "https://www.musinsa.com/preuser/events/50815",
+   "apply": {
+    "url": "https://www.musinsa.com/preuser/events/50815"
+   },
+   "listed": "2026-12-01"
+  },
+  {
+   "id": "musinsa-50788",
+   "brand": "르샤트라1802",
+   "handle": null,
+   "platform": "musinsa",
+   "category": "multi",
+   "product": "핸드크림 트리오",
+   "start": "2026-12-01",
+   "end": "2026-12-07",
+   "announce": "2026-12-09",
+   "winners": 30,
+   "keywords": [
+    "무신사 프리유저",
+    "제품 무료 제공",
+    "리뷰 12/13~12/27"
+   ],
+   "origin": "https://www.musinsa.com/preuser/events/50788",
+   "apply": {
+    "url": "https://www.musinsa.com/preuser/events/50788"
+   },
+   "listed": "2026-12-01"
+  },
+  {
+   "id": "musinsa-50687",
+   "brand": "아이유닉",
+   "handle": null,
+   "platform": "musinsa",
+   "category": "skin",
+   "product": "베타글루칸 락토배리어 밀크 에센스",
+   "start": "2026-12-01",
+   "end": "2026-12-07",
+   "announce": "2026-12-09",
+   "winners": 30,
+   "keywords": [
+    "무신사 프리유저",
+    "제품 무료 제공",
+    "리뷰 12/13~12/27"
+   ],
+   "origin": "https://www.musinsa.com/preuser/events/50687",
+   "apply": {
+    "url": "https://www.musinsa.com/preuser/events/50687"
+   },
+   "listed": "2026-12-01"
+  },
+  {
+   "id": "musinsa-50684",
+   "brand": "파우치24",
+   "handle": null,
+   "platform": "musinsa",
+   "category": "multi",
+   "product": "퀸즈밤 보습 진정 멀티밤",
+   "start": "2026-12-01",
+   "end": "2026-12-07",
+   "announce": "2026-12-09",
+   "winners": 10,
+   "keywords": [
+    "무신사 프리유저",
+    "제품 무료 제공",
+    "리뷰 12/13~12/27"
+   ],
+   "origin": "https://www.musinsa.com/preuser/events/50684",
+   "apply": {
+    "url": "https://www.musinsa.com/preuser/events/50684"
+   },
+   "listed": "2026-12-01"
+  },
+  {
+   "id": "musinsa-50683",
+   "brand": "파우치24",
+   "handle": null,
+   "platform": "musinsa",
+   "category": "multi",
+   "product": "블룸 바디 버터 크림",
+   "start": "2026-12-01",
+   "end": "2026-12-07",
+   "announce": "2026-12-09",
+   "winners": 10,
+   "keywords": [
+    "무신사 프리유저",
+    "제품 무료 제공",
+    "리뷰 12/13~12/27"
+   ],
+   "origin": "https://www.musinsa.com/preuser/events/50683",
+   "apply": {
+    "url": "https://www.musinsa.com/preuser/events/50683"
+   },
+   "listed": "2026-12-01"
+  },
+  {
+   "id": "musinsa-50671",
+   "brand": "리제서",
+   "handle": null,
+   "platform": "musinsa",
+   "category": "lip",
+   "product": "글로우 아르코 오일광 틴트 6컬러",
+   "start": "2026-12-01",
+   "end": "2026-12-07",
+   "announce": "2026-12-09",
+   "winners": 30,
+   "keywords": [
+    "무신사 프리유저",
+    "제품 무료 제공",
+    "리뷰 12/13~12/27"
+   ],
+   "origin": "https://www.musinsa.com/preuser/events/50671",
+   "apply": {
+    "url": "https://www.musinsa.com/preuser/events/50671"
+   },
+   "listed": "2026-12-01"
+  },
+  {
+   "id": "musinsa-50670",
+   "brand": "닥터엘시아",
+   "handle": null,
+   "platform": "musinsa",
+   "category": "skin",
+   "product": "PDRN 리쥬 2000 크림 2개 세트",
+   "start": "2026-12-01",
+   "end": "2026-12-07",
+   "announce": "2026-12-09",
+   "winners": 40,
+   "keywords": [
+    "무신사 프리유저",
+    "제품 무료 제공",
+    "리뷰 12/13~12/27"
+   ],
+   "origin": "https://www.musinsa.com/preuser/events/50670",
+   "apply": {
+    "url": "https://www.musinsa.com/preuser/events/50670"
+   },
+   "listed": "2026-12-01"
+  },
+  {
+   "id": "musinsa-50669",
+   "brand": "닷츠",
+   "handle": null,
+   "platform": "musinsa",
+   "category": "lip",
+   "product": "컬러 치크팝 커맨드 블러셔 3컬러",
+   "start": "2026-12-01",
+   "end": "2026-12-07",
+   "announce": "2026-12-09",
+   "winners": 30,
+   "keywords": [
+    "무신사 프리유저",
+    "제품 무료 제공",
+    "리뷰 12/13~12/27"
+   ],
+   "origin": "https://www.musinsa.com/preuser/events/50669",
+   "apply": {
+    "url": "https://www.musinsa.com/preuser/events/50669"
+   },
+   "listed": "2026-12-01"
+  },
+  {
+   "id": "musinsa-50661",
+   "brand": "아이유닉",
+   "handle": null,
+   "platform": "musinsa",
+   "category": "skin",
+   "product": "베타글루칸 락토 배리어 밀크 마스크 5개입",
+   "start": "2026-12-01",
+   "end": "2026-12-07",
+   "announce": "2026-12-09",
+   "winners": 30,
+   "keywords": [
+    "무신사 프리유저",
+    "제품 무료 제공",
+    "리뷰 12/13~12/27"
+   ],
+   "origin": "https://www.musinsa.com/preuser/events/50661",
+   "apply": {
+    "url": "https://www.musinsa.com/preuser/events/50661"
+   },
+   "listed": "2026-12-01"
+  },
+  {
+   "id": "musinsa-50659",
+   "brand": "르샤트라1802",
+   "handle": null,
+   "platform": "musinsa",
+   "category": "skin",
+   "product": "비타민 수분 크림",
+   "start": "2026-12-01",
+   "end": "2026-12-07",
+   "announce": "2026-12-09",
+   "winners": 30,
+   "keywords": [
+    "무신사 프리유저",
+    "제품 무료 제공",
+    "리뷰 12/13~12/27"
+   ],
+   "origin": "https://www.musinsa.com/preuser/events/50659",
+   "apply": {
+    "url": "https://www.musinsa.com/preuser/events/50659"
+   },
+   "listed": "2026-12-01"
+  },
+  {
+   "id": "musinsa-50270",
+   "brand": "더진스",
+   "handle": null,
+   "platform": "musinsa",
+   "category": "skin",
+   "product": "세라듀 부스트 세럼 마스크팩 1매 추가 증정",
+   "start": "2026-12-01",
+   "end": "2026-12-07",
+   "announce": "2026-12-09",
+   "winners": 30,
+   "keywords": [
+    "무신사 프리유저",
+    "제품 무료 제공",
+    "리뷰 12/13~12/27"
+   ],
+   "origin": "https://www.musinsa.com/preuser/events/50270",
+   "apply": {
+    "url": "https://www.musinsa.com/preuser/events/50270"
+   },
+   "listed": "2026-12-01"
+  },
+  {
+   "id": "stylec-169550",
+   "brand": "마릭스",
+   "handle": null,
+   "platform": "stylec",
+   "category": "skin",
+   "product": "어반 스킨핏 듀오 (세럼+크림) 8만원 상당",
+   "start": "2026-12-01",
+   "end": "2026-12-07",
+   "announce": "2026-12-09",
+   "winners": 10,
+   "keywords": [
+    "스타일씨",
+    "제공형",
+    "인스타그램",
+    "후기 12/18까지"
+   ],
+   "origin": "https://www.stylec.co.kr/trials/169550",
+   "apply": {
+    "url": "https://www.stylec.co.kr/trials/169550"
+   },
+   "listed": "2026-12-01"
+  },
+  {
+   "id": "stylec-169515",
+   "brand": "세렉소",
+   "handle": null,
+   "platform": "stylec",
+   "category": "skin",
+   "product": "엑소시카 울트라 HA 토너 150ml",
+   "start": "2026-12-01",
+   "end": "2026-12-07",
+   "announce": "2026-12-09",
+   "winners": 20,
+   "keywords": [
+    "스타일씨",
+    "제공형",
+    "인스타그램",
+    "후기 12/18까지"
+   ],
+   "origin": "https://www.stylec.co.kr/trials/169515",
+   "apply": {
+    "url": "https://www.stylec.co.kr/trials/169515"
+   },
+   "listed": "2026-12-01"
+  },
+  {
+   "id": "stylec-169412",
+   "brand": "닥터토비아",
+   "handle": "@doctortobia.official",
+   "platform": "stylec",
+   "category": "hair",
+   "product": "모발 밀도 트리트먼트 250ml",
+   "start": "2026-12-01",
+   "end": "2026-12-05",
+   "announce": "2026-12-07",
+   "winners": 3,
+   "keywords": [
+    "스타일씨",
+    "제공형",
+    "인스타그램",
+    "후기 12/14까지"
+   ],
+   "origin": "https://www.stylec.co.kr/trials/169412",
+   "apply": {
+    "url": "https://www.stylec.co.kr/trials/169412"
+   },
+   "listed": "2026-12-01"
+  },
+  {
+   "id": "stylec-169378",
+   "brand": "세렌티카",
+   "handle": null,
+   "platform": "stylec",
+   "category": "skin",
+   "product": "프레스티지 인텐시브 리치 세럼 50mL (톤업 세럼)",
+   "start": "2026-12-01",
+   "end": "2026-12-06",
+   "announce": "2026-12-08",
+   "winners": 4,
+   "keywords": [
+    "스타일씨",
+    "제공형",
+    "인스타그램",
+    "후기 12/15까지"
+   ],
+   "origin": "https://www.stylec.co.kr/trials/169378",
+   "apply": {
+    "url": "https://www.stylec.co.kr/trials/169378"
+   },
+   "listed": "2026-12-01"
+  },
+  {
+   "id": "stylec-169321",
+   "brand": "수페",
+   "handle": "@soofee_official",
+   "platform": "stylec",
+   "category": "skin",
+   "product": "버치 리치 오리진 앰플 100ml",
+   "start": "2026-12-01",
+   "end": "2026-12-07",
+   "announce": "2026-12-09",
+   "winners": 20,
+   "keywords": [
+    "스타일씨",
+    "제공형",
+    "인스타그램",
+    "후기 12/23까지"
+   ],
+   "origin": "https://www.stylec.co.kr/trials/169321",
+   "apply": {
+    "url": "https://www.stylec.co.kr/trials/169321"
+   },
+   "listed": "2026-12-01"
+  },
+  {
+   "id": "sum37-secret-essence-blog",
+   "brand": "숨37",
+   "handle": "",
+   "platform": "powderroom",
+   "category": "skin",
+   "product": "시크릿 에센스 — 카페·블로그 체험단 200명",
+   "start": "2026-12-01",
+   "end": "2026-12-04",
+   "announce": "2026-12-08",
+   "winners": 200,
+   "keywords": [
+    "파우더룸 응모",
+    "카페·블로그 후기",
+    "미션 12/10~12/15"
+   ],
+   "origin": "https://www.powderroom.co.kr/event/87912361",
+   "apply": {
+    "url": "https://www.powderroom.co.kr/event/87912361"
+   },
+   "listed": "2026-12-01"
   }
  ],
  "events": [
@@ -6124,6 +6319,31 @@
     "url": "https://x.com/Bibiangofficial/status/2126858693987750294"
    },
    "listed": "2026-11-30"
+  },
+  {
+   "id": "ev-biodance-advent-day2",
+   "brand": "바이오던스",
+   "handle": "@biodance_korea",
+   "platform": "x",
+   "category": "skin",
+   "kind": "gift",
+   "product": "어드벤트 캘린더 DAY 2 — 올영 어워즈 수상 기념 스페셜 키트(콜라겐 겔마스크 어워즈 한정 기획세트) 3명, RT+하트+멘션",
+   "start": "2026-12-01",
+   "end": "2026-12-04",
+   "announce": null,
+   "winners": 3,
+   "keywords": [
+    "RT",
+    "하트",
+    "멘션 #올영어워즈 #원조겔마스크",
+    "당발 12월 둘째 주 중",
+    "인스타 중복 당첨 불가"
+   ],
+   "origin": "https://x.com/biodance_korea/status/2127553267433456023",
+   "apply": {
+    "url": "https://x.com/biodance_korea/status/2127553267433456023"
+   },
+   "listed": "2026-12-01"
   }
  ]
 }
